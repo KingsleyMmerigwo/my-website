@@ -1,0 +1,484 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 5%;
+    margin-top: 1%;
+}
+.menu-icon{
+    display: none;
+    font-size: 200%;
+    cursor: pointer;
+}
+.logo{
+    font-size: 150%;
+    font-weight: bold;
+}
+.logo span{
+    color: green;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 3%;
+}
+ul{
+    display: flex;
+    justify-content: center;
+}
+.navbar ul li{
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 8px 15px;
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+.navbar a:hover{
+    color: green;
+}
+.search-bar{
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 30px;
+    padding: 5px;
+}
+input{
+    border: none;
+    outline: none;
+    padding: 5px;
+    border-radius: 30px;
+    text-align: center;
+}
+.search-bar .fa-solid{
+    margin-left: -10%;
+}
+.navbar button , .hero-text button{
+    padding: 8px 15px;
+    border: none;
+    outline: none;
+    background-color: black;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.navbar button a , .hero-text button a{
+    text-decoration: none;
+    color: white;
+}
+.hero-text{
+    width: 90%;
+    margin: auto;
+    height: 30vh;
+    background-color: green;
+    text-align: center;
+    justify-content: center;
+    margin-top: 0.5%;
+    border-radius: 20px;
+}
+.text1{
+    color: black;
+    font-size: 150%;
+    padding: 4%;
+}
+.hero-text button {
+    background-color: transparent;
+}
+.hero-text button a{
+    color: white;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 70%;
+}
+.hero-text2{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    margin-top: 4%;
+}
+.hero-text2 p{
+    color: green;
+    font-size: 120%;
+    line-height: 1.5;
+    font-weight: bold;
+}
+.hero-text2 h2{
+    word-spacing: 5px;
+    font-weight: bold;
+    font-size: 180%;
+}
+.hero-text2 h2 span{
+    background-color: green;
+    border-radius: 10px;
+    padding: 5px;
+}
+section{
+    width: 90%;
+    margin: auto;
+    margin-top: 4%;
+    flex-wrap: wrap;
+    gap: 1%;
+    justify-content: center;
+    box-sizing: border-box;
+    flex: 1 1 calc(33.333% - 20px); /* 3 per row, minus gap */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2%;
+}
+.box{
+    background-color: gainsboro;
+    color: black;
+    text-align: left;
+    padding: 12%;
+    border-radius: 20px;    
+    height: 200px;
+    box-shadow: 0 2px 4px black;
+}
+.box1{
+    background-color:black;
+    color: white;
+    text-align: left;
+    padding: 12%;
+    border-radius: 20px;    
+    height: 200px;
+    box-shadow: 0 2px 4px black;
+}
+.box2{
+    background-color: green;
+    color: white;
+    text-align: left;
+    padding: 12%;
+    border-radius: 20px;    
+    height: 200px;
+    box-shadow: 0 2px 4px black;
+}
+.box3{
+    background-color: white;
+    color: black;
+    text-align: left;
+    padding: 12%;
+    border-radius: 20px;    
+    height: 200px;
+    box-shadow: 0 2px 4px black;
+}
+.box .fa-solid{
+    font-size: 150%;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.box1 .fa-solid{
+    font-size: 150%;
+    background-color: green;
+    color: black;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.box2 .fa-solid{
+    font-size: 150%;
+    background-color: black;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.box3 .fa-solid{
+    font-size: 150%;
+    background-color: gainsboro;
+    color: black;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.hero-text3{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    margin-top: 6%;
+}
+.hero-text3 p{
+    color: green;
+    font-size: 120%;
+}
+.hero-text3 h2{
+    margin-top: 1%;
+    word-spacing: 2px;
+    font-weight: bold;
+    font-size: 180%;
+}
+.hero-text3 span p{
+    color: black;
+    margin-top: 1%;
+    font-size: 80%;
+}
+.pricing{
+    width: 90%;
+    margin: auto;
+    margin-top: 4%;
+    flex-wrap: wrap;
+    gap: 1%;
+    justify-content: center;
+    box-sizing: border-box;
+    flex: 1 1 calc(33.333% - 20px); /* 3 per row, minus gap */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2%;
+}
+.card1{
+    background-color: black;
+    color: white;
+    text-align: left;
+    padding: 8%;
+    border-radius: 20px;    
+    height: 350px;
+    box-shadow: 0 2px 4px black;
+}
+.card{
+    background-color: gainsboro;
+    color: black;
+    text-align: left;
+    padding: 8%;
+    border-radius: 20px;    
+    height: 350px;
+    box-shadow: 0 2px 4px black;
+}
+.card p{
+    font-weight: bold;
+    line-height: 1.5;
+    margin-top: 3%;
+}
+.card1 p{
+    font-weight: bold;
+    line-height: 1.5;
+    margin-top: 3%;
+}
+.card p span{
+    color: green;
+    font-size: 200%;
+}
+.card1 p span{
+    color: green;
+    font-size: 200%;
+}
+.card h3{
+    margin-top: 5%;
+    font-size: 120%;
+    font-weight: bold;
+}
+.card1 h3{
+    margin-top: 5%;
+    font-size: 120%;
+    font-weight: bold;
+}
+.card ul{
+    display: inline;
+    list-style:disc;
+}
+.card1 ul{
+    display: inline;
+    list-style: disc;
+
+}
+.card ul li{
+    margin-top: 3%;
+}
+.card1 ul li{
+    margin-top: 3%;
+}
+.card button{
+    margin-top: 5%;
+    background-color: green;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+.card1 button{
+    margin-top: 5%;
+    background-color: green;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}   
+.card button a{
+    text-decoration: none;
+    color: black;
+}
+.card1 button a{
+    text-decoration: none;
+    color: black;
+}
+footer{
+   width: 90%;
+    margin: auto;
+    margin-top: 4%;
+        
+}
+footer .footer-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 5%;
+    background-color: black;
+    border-radius:0  0 20px 20px;
+    box-shadow: 0 2px 4px black;
+    
+}
+footer .footer-links h3{
+    font-size: 150%;
+    font-weight: bold;
+    color: green;
+}
+footer .footer-links ul{
+    display: block;
+    justify-content: center;
+    gap: 5%;
+    padding: 1%;
+    line-height: 120%;
+}
+footer .footer-links ul li a{
+    list-style: none;
+    color: white;
+    text-decoration: none;
+}
+footer .footer-section{
+    text-align: left;
+    color: white;
+    margin-top: 3%;
+}
+footer .footer-section h3{
+    font-size: 150%;
+    font-weight: bold;
+    color: green;
+}
+
+footer .footer-section .fa-solid{
+    font-size: 150%;
+    cursor: pointer;
+}
+footer .footer-section1{    
+    text-align: left;
+    color: white;
+    margin-top: -3%;
+}
+footer .footer-section1 h3{
+    font-size: 150%;
+    font-weight: bold;
+    color: green;
+}
+footer .footer-section1 .fa-brands{
+    font-size: 150%;
+    cursor: pointer;
+    margin-top: 3%;
+    padding: 1%;
+
+}
+footer .footer-text{
+    text-align: left;
+    color: white;
+    padding: 2%;
+    margin-top: 3%;
+}
+
+@media (max-width: 480px)
+{    
+    .menu-icon{
+        display: block;
+    }
+    nav {
+        flex-direction: row;
+        align-items: center;
+    }
+    .navbar{
+        display: none;
+    }
+    section{
+    width: 100%;
+    margin-top: 4%;
+    box-sizing: border-box;
+    display: block;
+    justify-content: center;
+    gap: 2%;
+    
+    }
+    .box, .box1, .box2, .box3{
+    width: 90%;
+    margin: auto;
+    height: inherit;
+    margin-bottom: 10%;
+    }
+    .pricing{
+    width: 100%;
+    margin-top: 4%;
+    justify-content: center;
+    box-sizing: border-box;
+    display: block;
+    gap: 2%;
+    }
+    .card, .card1{
+    width: 90%;
+    margin: auto;
+    height: inherit;
+    margin-bottom: 10%;
+    }
+    footer .footer-container{
+    display: block;
+    align-items: center;
+    justify-content: space-around;
+    padding: 5%;
+    background-color: black;
+    border-radius:0  0 20px 20px;
+    box-shadow: 0 2px 4px black;
+    }
+    footer .footer-section1{
+    margin-top: 5%;
+    }
+    .hero-text{
+    height: 15vh;
+    }
+    .navbar.active {
+    display: block;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background-color: white;
+    width: 100%;
+    text-align: center;
+    z-index: 100;
+    }
+
+    .navbar.active ul {
+    flex-direction: column;
+    }
+
+    .navbar.active ul li {
+    margin: 15px 0;
+    }
+}
+
